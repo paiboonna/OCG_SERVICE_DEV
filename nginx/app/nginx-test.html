@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nginx Test</title>
+  <style>
+    :root {
+      color-scheme: light;
+      font-family: Arial, Helvetica, sans-serif;
+      color: #1f2937;
+      background: #f6f7f9;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+    }
+
+    main {
+      width: min(720px, calc(100vw - 32px));
+      background: #ffffff;
+      border: 1px solid #d8dee8;
+      border-radius: 8px;
+      padding: 28px;
+      box-shadow: 0 16px 44px rgba(31, 41, 55, 0.08);
+    }
+
+    h1 {
+      margin: 0 0 8px;
+      font-size: 28px;
+      line-height: 1.2;
+    }
+
+    p {
+      margin: 0;
+      color: #4b5563;
+      line-height: 1.6;
+    }
+
+    .status {
+      display: grid;
+      gap: 12px;
+      margin-top: 24px;
+    }
+
+    .row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 14px 16px;
+      border: 1px solid #e5e7eb;
+      border-radius: 8px;
+      background: #fbfcfe;
+    }
+
+    .label {
+      font-weight: 700;
+    }
+
+    .result {
+      min-width: 112px;
+      text-align: center;
+      border-radius: 999px;
+      padding: 6px 10px;
+      font-size: 13px;
+      font-weight: 700;
+      background: #eef2f7;
+      color: #374151;
+    }
+
+    .ok {
+      background: #dcfce7;
+      color: #166534;
+    }
+
+    .fail {
+      background: #fee2e2;
+      color: #991b1b;
+    }
+
+    button {
+      border: 0;
+      border-radius: 8px;
+      padding: 10px 14px;
+      font-weight: 700;
+      color: #ffffff;
+      background: #2563eb;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background: #1d4ed8;
+    }
+
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 22px;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Nginx is running</h1>
+    <p>This page is served directly by nginx. Use it to confirm static serving, health endpoint, and proxy routes.</p>
+
+    <section class="status" aria-label="Nginx checks">
+      <div class="row">
+        <span class="label">Static page</span>
+        <span class="result ok">OK</span>
+      </div>
+      <div class="row">
+        <span class="label">/health</span>
+        <span id="health-result" class="result">Checking</span>
+      </div>
+      <div class="row">
+        <span class="label">/api/</span>
+        <span id="api-result" class="result">Not tested</span>
+      </div>
+      <div class="row">
+        <span class="label">/api/budget-ai/</span>
+        <span id="ai-result" class="result">Not tested</span>
+      </div>
+      <div class="row">
+        <span class="label">budget-afdc-ui</span>
+        <span id="afdc-ui-result" class="result">Not tested</span>
+      </div>
+      <div class="row">
+        <span class="label">budget-afdc-api</span>
+        <span id="afdc-api-result" class="result">Not tested</span>
+      </div>
+    </section>
+
+    <div class="actions">
+      <button type="button" data-check="/health" data-target="health-result">Test health</button>
+      <button type="button" data-check="/api/" data-target="api-result">Test API proxy</button>
+      <button type="button" data-check="/api/budget-ai/" data-target="ai-result">Test AI proxy</button>
+      <button type="button" data-check="/budget-afdc/" data-target="afdc-ui-result">Test AFDC UI</button>
+      <button type="button" data-check="/budget-afdc/api/health" data-target="afdc-api-result">Test AFDC API</button>
+    </div>
+  </main>
+
+  <script>
+    async function checkEndpoint(path, targetId) {
+      var result = document.getElementById(targetId);
+      result.className = 'result';
+      result.textContent = 'Checking';
+
+      try {
+        var response = await fetch(path, { cache: 'no-store' });
+        result.textContent = response.status + ' ' + response.statusText;
+        result.className = response.ok ? 'result ok' : 'result fail';
+      } catch (error) {
+        result.textContent = 'Failed';
+        result.className = 'result fail';
+      }
+    }
+
+    document.querySelectorAll('[data-check]').forEach(function (button) {
+      button.addEventListener('click', function () {
+        checkEndpoint(button.dataset.check, button.dataset.target);
+      });
+    });
+
+    checkEndpoint('/health', 'health-result');
+    checkEndpoint('/budget-afdc/', 'afdc-ui-result');
+    checkEndpoint('/budget-afdc/api/health', 'afdc-api-result');
+  </script>
+</body>
+</html>

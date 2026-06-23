@@ -1,0 +1,21 @@
+{
+  "menus": [
+    {
+      "key": "dashboard",
+      "label": "Dashboard",
+      "path": "/dashboard",
+      "icon": "DashboardOutlined"
+    },
+    {
+      "key": "budget",
+      "label": "ตารางงบประมาณ",
+      "path": "/budget",
+      "icon": "TableOutlined"
+    }
+  ],
+  "roles": {
+    "admin":   ["dashboard", "budget"],   
+    "plan":    ["dashboard"],            
+    "budget":  ["budget"]              
+  }
+}

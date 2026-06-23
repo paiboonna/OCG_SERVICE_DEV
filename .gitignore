@@ -1,0 +1,59 @@
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Build output
+dist/
+dist-ssr/
+build/
+coverage/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Logs and runtime files
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Generated/cache data
+budget-ai/data/ocr-cache/
+budget-ai/data/generated-images/
+budget-ai/data/generated-audio/
+
+# User-uploaded/runtime documents
+**/upload/
+**/uploads/
+
+# Local/private app data
+budget-api/data/google_calendar_tokens.json
+budget-ai/data/conversations.json
+
+# Local tools/runtime artifacts
+tools/*.zip
+tools/nginx-*/
+tools/nginx-*/logs/
+tools/nginx-*/temp/
+tools/nginx-*/client_body_temp/
+tools/nginx-*/proxy_temp/
+tools/nginx-*/fastcgi_temp/
+tools/nginx-*/uwsgi_temp/
+tools/nginx-*/scgi_temp/
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+*.zip
+.idea/
+.vscode/*
+!.vscode/extensions.json
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?

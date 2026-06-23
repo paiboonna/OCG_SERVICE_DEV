@@ -1,0 +1,80 @@
+{
+  "meta": {
+    "version": "1.0",
+    "source": "New GFMIS Thai"
+  },
+  "budgets": [
+    {
+      "fiscalYear": 2569,
+      "totalBudget": 15170997000,
+      "status": "active",
+      "plans": [
+        {
+          "planId": "P01",
+          "planCode": "01",
+          "planName": "แผนงานยุทธศาสตร์เสริมสร้างความมั่นคงของสถาบันหลักของชาติ",
+          "budget": 58195400,
+          "type": "strategic"
+        },
+        {
+          "planId": "P02",
+          "planCode": "02",
+          "planName": "แผนงานบูรณาการขับเคลื่อนการแก้ไขปัญหาจังหวัดชายแดนภาคใต้",
+          "budget": 7000000,
+          "type": "integration"
+        },
+        {
+          "planId": "P03",
+          "planCode": "03",
+          "planName": "แผนงานบูรณาการป้องกัน ปราบปราม และแก้ไขปัญหายาเสพติด",
+          "budget": 14925000,
+          "type": "integration"
+        },
+        {
+          "planId": "P04",
+          "planCode": "04",
+          "planName": "แผนงานยุทธศาสตร์ป้องกันและแก้ไขปัญหาที่มีผลกระทบต่อความมั่นคง",
+          "budget": 37000000,
+          "type": "strategic"
+        },
+        {
+          "planId": "P05",
+          "planCode": "05",
+          "planName": "แผนงานยุทธศาสตร์พัฒนาศักยภาพการป้องกันประเทศ และความพร้อมเผชิญภัยคุกคามทุกรูปแบบ",
+          "budget": 5795704000,
+          "type": "strategic"
+        },
+        {
+          "planId": "P06",
+          "planCode": "06",
+          "planName": "แผนงานยุทธศาสตร์ส่งเสริมความสัมพันธ์ระหว่างประเทศ",
+          "budget": 77041800,
+          "type": "strategic"
+        },
+        {
+          "planId": "P07",
+          "planCode": "07",
+          "planName": "แผนงานพื้นฐานด้านความมั่นคง",
+          "budget": 1665607100,
+          "type": "baseline"
+        },
+        {
+          "planId": "P08",
+          "planCode": "08",
+          "planName": "แผนงานบุคลากรภาครัฐ",
+          "budget": 7515523700,
+          "type": "personnel"
+        }
+      ]
+    }
+    ,
+    {
+  "fiscalYear": 2570,
+  "totalBudget": 16000000000,
+  "status": "draft",
+  "plans": []
+}
+
+  ]
+  
+}

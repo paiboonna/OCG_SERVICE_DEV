@@ -1,0 +1,126 @@
+{
+  "budget_execution": [
+    {
+      "record_id": "2568-2025-12-01",
+      "fiscal_year": 2568,
+      "as_of_date": "2025-12-01",
+      "as_of_date_display": "ณ 1 ธ.ค. 68",
+
+      "reserved_fund": {
+        "title": "สถานภาพการเบิกจ่ายเงินกัน",
+        "items": [
+          {
+            "id": 1,
+            "budget_type_code": "BGT_ARMY",
+            "budget_type_name": "งบ. บก.ทท.",
+            "total_budget": 1573.33,
+            "spent_amount": 223.92,
+            "spent_percent": 14.23,
+            "remaining_to_spend_percent": 0.89,
+            "balances": [
+              { "doc_type": "PO", "amount": 1252.92 },
+              { "doc_type": "CX", "amount": 93.09 },
+              { "doc_type": "OX", "amount": 2.51 },
+              { "doc_type": "TOTAL", "amount": 1348.52 }
+            ]
+          },
+          {
+            "id": 2,
+            "budget_type_code": "BGT_CENTER",
+            "budget_type_name": "งบกลาง",
+            "total_budget": 1039.82,
+            "spent_amount": 93.34,
+            "spent_percent": 8.98,
+            "remaining_to_spend_percent": 0.08,
+            "balances": [
+              { "doc_type": "PO", "amount": 399.25 },
+              { "doc_type": "CX", "amount": 335.33 },
+              { "doc_type": "OX", "amount": 211.82 },
+              { "doc_type": "TOTAL", "amount": 946.40 }
+            ]
+          }
+        ]
+      },
+
+      "spending_summary": {
+        "title": "การเบิกจ่ายงบประมาณ",
+        "items": [
+          {
+            "id": 1,
+            "expense_type_code": "TOTAL",
+            "expense_type_name": "ภาพรวม",
+            "is_summary": true,
+            "budget_allocation": 15170.99,
+            "spent_amount": 1879.10,
+            "spent_percent": 12.39,
+            "remaining_amount": 13291.89,
+            "target_percent_daily": 22.24,
+            "diff_from_target_percent": -9.85
+          },
+          {
+            "id": 2,
+            "expense_type_code": "CURRENT",
+            "expense_type_name": "รายจ่ายประจำ",
+            "budget_allocation": 10606.45,
+            "spent_amount": 1637.31,
+            "spent_percent": 15.44,
+            "remaining_amount": 8969.14,
+            "target_percent_daily": 24.93,
+            "diff_from_target_percent": -9.49
+          },
+          {
+            "id": 3,
+            "expense_type_code": "CAPITAL",
+            "expense_type_name": "รายจ่ายลงทุน",
+            "budget_allocation": 4564.54,
+            "spent_amount": 241.79,
+            "spent_percent": 5.30,
+            "remaining_amount": 4322.75,
+            "target_percent_daily": 13.48,
+            "diff_from_target_percent": -8.18
+          }
+        ]
+      },
+
+      "expense_usage": {
+        "title": "การใช้จ่ายงบประมาณ",
+        "items": [
+          {
+            "id": 1,
+            "expense_type_code": "TOTAL",
+            "expense_type_name": "ภาพรวม",
+            "is_summary": true,
+            "budget_allocation": 15170.99,
+            "spent_amount": 1500.00,
+            "spent_percent": 9.90,
+            "remaining_amount": 13670.99,
+            "target_percent_daily": 22.24,
+            "diff_from_target_percent": -12.34
+          },
+          {
+            "id": 2,
+            "expense_type_code": "CURRENT",
+            "expense_type_name": "รายจ่ายประจำ",
+            "budget_allocation": 10606.45,
+            "spent_amount": 1300.00,
+            "spent_percent": 12.25,
+            "remaining_amount": 9306.45,
+            "target_percent_daily": 24.93,
+            "diff_from_target_percent": -12.68
+          },
+          {
+            "id": 3,
+            "expense_type_code": "CAPITAL",
+            "expense_type_name": "รายจ่ายลงทุน",
+            "budget_allocation": 4564.54,
+            "spent_amount": 200.00,
+            "spent_percent": 4.38,
+            "remaining_amount": 4364.54,
+            "target_percent_daily": 13.48,
+            "diff_from_target_percent": -9.10
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="th">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Budget AI</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <section class="chat-panel" aria-label="Budget AI voice chat">
+        <header class="chat-header">
+          <div>
+            <p class="eyebrow">Budget AI</p>
+            <h1>ถามเอกสารงบประมาณด้วยเสียง</h1>
+          </div>
+          <div class="status-pill" id="voiceSupport">กำลังตรวจสอบเสียง</div>
+        </header>
+
+        <section class="controls" aria-label="ตั้งค่าคำถาม">
+          <label>
+            หมวดเอกสาร
+            <select id="folder">
+              <option value="all">ทั้งหมด</option>
+              <option value="plan">แผน</option>
+              <option value="red">งบ/รายงาน</option>
+              <option value="control">ควบคุมงบ</option>
+              <option value="kpi">KPI</option>
+              <option value="ocgdss">OCGDSS</option>
+            </select>
+          </label>
+          <label>
+            โหมดงาน
+            <select id="mode">
+              <option value="ถามตอบ">ถามตอบ</option>
+              <option value="สรุป">สรุป</option>
+              <option value="วิเคราะห์">วิเคราะห์</option>
+            </select>
+          </label>
+          <label>
+            ผู้ให้บริการ
+            <select id="provider">
+              <option value="auto">อัตโนมัติ</option>
+              <option value="anthropic">Anthropic</option>
+              <option value="openai">OpenAI</option>
+              <option value="thaillm">ThaiLLM</option>
+            </select>
+          </label>
+        </section>
+
+        <section class="conversation" id="conversation" aria-live="polite">
+          <article class="message assistant">
+            <div class="message-label">AI</div>
+            <p>กดไมค์แล้วพูดคำถามภาษาไทย หรือพิมพ์คำถามด้านล่างได้เลยครับ</p>
+          </article>
+        </section>
+
+        <form class="composer" id="chatForm">
+          <button class="icon-button" type="button" id="micButton" title="ถามด้วยเสียง" aria-label="ถามด้วยเสียง">
+            <span id="micIcon">🎙</span>
+          </button>
+          <textarea id="question" rows="2" placeholder="พิมพ์หรือพูดคำถาม..." required></textarea>
+          <button class="icon-button" type="button" id="speakButton" title="อ่านคำตอบล่าสุด" aria-label="อ่านคำตอบล่าสุด">
+            🔊
+          </button>
+          <button class="send-button" type="submit">ส่ง</button>
+        </form>
+
+        <p class="helper" id="helperText">พร้อมใช้งาน</p>
+      </section>
+    </main>
+    <script src="/app.js"></script>
+  </body>
+</html>

@@ -1,0 +1,110 @@
+{
+  "roles": {
+    "ADMIN": {
+      "name": "ผู้ดูแลระบบ",
+      "level": 3,
+      "canManageUsers": true,
+      "canEditData": true,
+      "canViewData": true
+    },
+    "EDITOR": {
+      "name": "ผู้ใช้เพิ่มลบแก้ไขได้",
+      "level": 2,
+      "canManageUsers": true,
+      "canEditData": true,
+      "canViewData": true
+    },
+    "VIEWER": {
+      "name": "ผู้ใช้ดูได้อย่างเดียว",
+      "level": 1,
+      "canManageUsers": false,
+      "canEditData": false,
+      "canViewData": true
+    }
+  },
+  "users": [
+    {
+      "personId": "localadmin",
+      "username": "localadmin",
+      "password": "123456",
+      "role": "ADMIN",
+      "authProvider": "LOCAL",
+      "unitGroupCode": "00",
+      "orgUnitCode": "00",
+      "orgUnitName": "นทพ.",
+      "orgUnitLevel": 1,
+      "active": true,
+      "displayName": "localadmin",
+      "fullName": "localadmin"
+    },
+    {
+      "personId": "pn000",
+      "username": "admin",
+      "role": "ADMIN",
+      "authProvider": "LOCAL",
+      "unitGroupCode": "00",
+      "orgUnitCode": "00",
+      "orgUnitName": "นทพ.",
+      "orgUnitLevel": 1,
+      "active": true,
+      "password": "123456",
+      "displayName": "ผู้จัดการระบบ นทพ.",
+      "fullName": "ผู้จัดการระบบ นทพ."
+    },
+    {
+      "personId": "1394301354",
+      "username": "surakan.w",
+      "role": "EDITOR",
+      "authProvider": "RTARF",
+      "unitGroupCode": "20",
+      "orgUnitCode": "20",
+      "orgUnitName": "สนภ.2 นทพ.",
+      "orgUnitLevel": 2,
+      "active": true,
+      "displayName": "surakan.w",
+      "fullName": "surakan.w"
+    },
+    {
+      "personId": "p24",
+      "username": "p24",
+      "role": "EDITOR",
+      "authProvider": "LOCAL",
+      "password": "123456",
+      "unitGroupCode": "24",
+      "orgUnitCode": "24",
+      "orgUnitName": "นพค.24",
+      "orgUnitLevel": 3,
+      "active": true,
+      "displayName": "นพค.24 สนภ.2 นทพ.",
+      "fullName": "นพค.24 สนภ.2 นทพ."
+    },
+    {
+      "personId": "p20",
+      "username": "p20",
+      "role": "EDITOR",
+      "authProvider": "LOCAL",
+      "password": "123456",
+      "unitGroupCode": "20",
+      "orgUnitCode": "20",
+      "orgUnitName": "สนภ.2 นทพ.",
+      "orgUnitLevel": 2,
+      "active": true,
+      "displayName": "สนภ.2 นพท.",
+      "fullName": "สนภ.2 นพท."
+    },
+    {
+      "personId": "1360301135",
+      "username": "paiboon.na",
+      "displayName": "น.อ.ไพบูลย์  นาสมจิตร",
+      "fullName": "น.อ.ไพบูลย์  นาสมจิตร",
+      "role": "ADMIN",
+      "authProvider": "RTARF",
+      "unitGroupCode": "00",
+      "orgUnitCode": "00",
+      "orgUnitName": "นทพ.",
+      "orgUnitLevel": 1,
+      "active": true
+    }
+  ],
+  "defaultRole": "VIEWER"
+}

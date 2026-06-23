@@ -1,0 +1,391 @@
+{
+  "dutyTypes": [
+    {
+      "code": "SENIOR_OFFICER",
+      "name": "นายทหารเวรผู้ใหญ่",
+      "order": 1
+    },
+    {
+      "code": "OFFICER",
+      "name": "นายทหารเวร",
+      "order": 2
+    },
+    {
+      "code": "CLERK",
+      "name": "เสมียนเวร",
+      "order": 3
+    },
+    {
+      "code": "PR",
+      "name": "เวรประชาสัมพันธ์",
+      "order": 4
+    }
+  ],
+  "locations": [
+    {
+      "code": "BLDG5",
+      "name": "เวรประจำอาคาร 5",
+      "shortName": "อาคาร 5",
+      "unitGroupCode": "6160000700",
+      "active": true,
+      "allowedDutyTypes": [
+        "SENIOR_OFFICER",
+        "OFFICER",
+        "CLERK",
+        "PR"
+      ]
+    },
+    {
+      "code": "HQ_RTARF",
+      "name": "เวร บก.ทท.",
+      "shortName": "บก.ทท.",
+      "unitGroupCode": "0000000000",
+      "active": true,
+      "allowedDutyTypes": [
+        "SENIOR_OFFICER",
+        "OFFICER"
+      ]
+    },
+    {
+      "code": "BLDG3",
+      "name": "เวรประจำอาคาร 3",
+      "shortName": "อาคาร 3",
+      "unitGroupCode": "6160000700",
+      "active": true,
+      "allowedDutyTypes": [
+        "OFFICER",
+        "CLERK"
+      ]
+    }
+  ],
+  "days": [
+    {
+      "id": "dutyDay_2026-02-10_HQ_RTARF",
+      "month": "2026-02",
+      "date": "2026-02-10",
+      "locationCode": "HQ_RTARF",
+      "note": "ชุดเวรกลางวัน",
+      "roles": [
+        {
+          "dutyTypeCode": "SENIOR_OFFICER",
+          "assignees": [
+            {
+              "personId": "1360301135",
+              "username": "paiboon.na",
+              "person": "น.อ. ไพบูลย์ นาสมจิตร ร.น.",
+              "unit": "สำนักงานปลัดบัญชีทหาร",
+              "unitGroupCode": "6160000700"
+            }
+          ]
+        },
+        {
+          "dutyTypeCode": "OFFICER",
+          "assignees": [
+            {
+              "personId": "1111111111",
+              "username": "officer.aa",
+              "person": "พ.ท. อานนท์ ใจดี",
+              "unit": "สำนักงานปลัดบัญชีทหาร",
+              "unitGroupCode": "6160000700"
+            },
+            {
+              "personId": "2222222222",
+              "username": "officer.bb",
+              "person": "ร.อ. บรรพต กล้าหาญ",
+              "unit": "สำนักงานปลัดบัญชีทหาร",
+              "unitGroupCode": "6160000700"
+            }
+          ]
+        }
+      ],
+      "createdAt": "2026-02-01T08:00:00.000Z",
+      "updatedAt": "2026-02-01T08:00:00.000Z"
+    },
+    {
+      "id": "dutyDay_2026-02-10_BLDG5",
+      "month": "2026-02",
+      "date": "2026-02-10",
+      "locationCode": "BLDG5",
+      "note": "",
+      "roles": [
+        {
+          "dutyTypeCode": "SENIOR_OFFICER",
+          "assignees": [
+            {
+              "personId": "3333333333",
+              "username": "senior.cc",
+              "person": "น.ท. ชัยวัฒน์ มั่นคง",
+              "unit": "สำนักงานปลัดบัญชีทหาร",
+              "unitGroupCode": "6160000700"
+            }
+          ]
+        },
+        {
+          "dutyTypeCode": "CLERK",
+          "assignees": [
+            {
+              "personId": "5555555555",
+              "username": "clerk.ee",
+              "person": "ส.อ. เอกชัย สุจริต",
+              "unit": "สำนักงานปลัดบัญชีทหาร",
+              "unitGroupCode": "6160000700"
+            }
+          ]
+        },
+        {
+          "dutyTypeCode": "PR",
+          "assignees": [
+            {
+              "personId": "6666666666",
+              "username": "pr.ff",
+              "person": "ส.ท. ฟ้าใส ประสานงาน",
+              "unit": "สำนักงานปลัดบัญชีทหาร",
+              "unitGroupCode": "6160000700"
+            },
+            {
+              "personId": "7777777777",
+              "username": "pr.gg",
+              "person": "ส.ท. กฤษณะ ประชาสัมพันธ์",
+              "unit": "สำนักงานปลัดบัญชีทหาร",
+              "unitGroupCode": "6160000700"
+            }
+          ]
+        }
+      ],
+      "createdAt": "2026-02-01T08:10:00.000Z",
+      "updatedAt": "2026-02-01T08:10:00.000Z"
+    },
+    {
+      "id": "dutyDay_2026-01-31_BLDG5",
+      "month": "2026-01",
+      "date": "2026-01-31",
+      "locationCode": "BLDG5",
+      "note": "",
+      "roles": [
+        {
+          "dutyTypeCode": "SENIOR_OFFICER",
+          "assignees": [
+            {
+              "personId": "1360301135",
+              "username": "paiboon.na",
+              "person": "น.อ. ไพบูลย์  นาสมจิตร ร.น.",
+              "unit": "กองเทคโนโลยีดิจิทัล สำนักงานปลัดบัญชีทหาร",
+              "unitGroupCode": "6160000700"
+            }
+          ]
+        }
+      ],
+      "createdAt": "2026-01-30T02:53:46.383Z",
+      "updatedAt": "2026-01-30T02:53:46.384Z"
+    },
+    {
+      "id": "dutyDay_2026-01-28_HQ_RTARF",
+      "month": "2026-0",
+      "date": "2026-01-28",
+      "locationCode": "HQ_RTARF",
+      "note": "",
+      "roles": [
+        {
+          "dutyTypeCode": "SENIOR_OFFICER",
+          "assignees": [
+            {
+              "personId": "1403801484",
+              "username": "anuwat.k",
+              "person": "พ.ท. อนุวัตร  คงกล่อม",
+              "unit": "กองเทคโนโลยีดิจิทัล สำนักงานปลัดบัญชีทหาร",
+              "unitGroupCode": "6160000700"
+            }
+          ]
+        }
+      ],
+      "createdAt": "2026-01-30T02:54:14.259Z",
+      "updatedAt": "2026-01-30T02:54:14.259Z"
+    },
+    {
+      "id": "dutyDay_2026-01-26_BLDG5",
+      "month": "2026-01",
+      "date": "2026-01-26",
+      "locationCode": "BLDG5",
+      "note": "",
+      "roles": [
+        {
+          "dutyTypeCode": "SENIOR_OFFICER",
+          "assignees": [
+            {
+              "personId": "1473316245",
+              "username": "peerapong.su",
+              "person": "พ.ท. พีรพงษ์  สุประดิษฐ์",
+              "unit": "กองโครงการ",
+              "unitGroupCode": "6160100200"
+            }
+          ]
+        }
+      ],
+      "createdAt": "2026-01-30T02:57:29.699Z",
+      "updatedAt": "2026-01-30T02:57:29.699Z"
+    },
+    {
+      "id": "dutyDay_2026-01-24_BLDG5",
+      "month": "2026-01",
+      "date": "2026-01-24",
+      "locationCode": "BLDG5",
+      "note": "",
+      "roles": [
+        {
+          "dutyTypeCode": "SENIOR_OFFICER",
+          "assignees": [
+            {
+              "personId": "1394301354",
+              "username": "surakan.w",
+              "person": "น.ท. สุระกาล  วะมะพุทธา ร.น.",
+              "unit": "กองเทคโนโลยีดิจิทัล สำนักงานปลัดบัญชีทหาร",
+              "unitGroupCode": "6160000700"
+            }
+          ]
+        },
+        {
+          "dutyTypeCode": "OFFICER",
+          "assignees": [
+            {
+              "personId": "1454100390",
+              "username": "aphisit.k",
+              "person": "ร.อ. อภิสิทธิ์  การะเวก ร.น.",
+              "unit": "กองพัฒนาระบบราชการ",
+              "unitGroupCode": "6160100300"
+            }
+          ]
+        },
+        {
+          "dutyTypeCode": "CLERK",
+          "assignees": [
+            {
+              "personId": "1565300550",
+              "username": "sittichai.m",
+              "person": "จ.ส.อ. สิทธิชัย  มาลาศรี",
+              "unit": "กองกลาง",
+              "unitGroupCode": "6160000100"
+            }
+          ]
+        }
+      ],
+      "createdAt": "2026-01-30T02:58:05.140Z",
+      "updatedAt": "2026-01-30T03:12:12.155Z"
+    },
+    {
+      "id": "dutyDay_2026-06-14_BLDG5",
+      "month": "2026-06",
+      "date": "2026-06-14",
+      "locationCode": "BLDG5",
+      "note": "",
+      "roles": [
+        {
+          "dutyTypeCode": "SENIOR_OFFICER",
+          "assignees": [
+            {
+              "personId": "1394301354",
+              "username": "surakan.w",
+              "person": "น.ท. สุระกาล  วะมะพุทธา ร.น.",
+              "unit": "กองเทคโนโลยีดิจิทัล สำนักงานปลัดบัญชีทหาร",
+              "unitGroupCode": "6160000700"
+            }
+          ]
+        },
+        {
+          "dutyTypeCode": "OFFICER",
+          "assignees": [
+            {
+              "personId": "1454100390",
+              "username": "aphisit.k",
+              "person": "ร.อ. อภิสิทธิ์  การะเวก ร.น.",
+              "unit": "กองพัฒนาระบบราชการ",
+              "unitGroupCode": "6160100300"
+            }
+          ]
+        },
+        {
+          "dutyTypeCode": "CLERK",
+          "assignees": [
+            {
+              "personId": "1565300550",
+              "username": "sittichai.m",
+              "person": "จ.ส.อ. สิทธิชัย  มาลาศรี",
+              "unit": "กองกลาง",
+              "unitGroupCode": "6160000100"
+            }
+          ]
+        }
+      ],
+      "createdAt": "2026-06-30T02:58:05.140Z",
+      "updatedAt": "2026-06-30T03:12:12.155Z"
+    },
+    {
+      "id": "dutyDay_2026-06-20_BLDG5",
+      "month": "2026-06",
+      "date": "2026-06-20",
+      "locationCode": "BLDG5",
+      "note": "",
+      "roles": [
+        {
+          "dutyTypeCode": "SENIOR_OFFICER",
+          "assignees": [
+            {
+              "personId": "",
+              "username": "manual:1781340222939_da636e",
+              "person": "น.อ.ไพบูลย์ นาสมจิตร",
+              "unit": "กทด.สปช.ทหาร",
+              "unitGroupCode": ""
+            }
+          ]
+        }
+      ],
+      "createdAt": "2026-06-13T08:44:05.578Z",
+      "updatedAt": "2026-06-13T08:44:05.578Z"
+    },
+    {
+      "id": "dutyDay_2026-06-27_HQ_RTARF",
+      "month": "2026-06",
+      "date": "2026-06-27",
+      "locationCode": "HQ_RTARF",
+      "note": "",
+      "roles": [
+        {
+          "dutyTypeCode": "SENIOR_OFFICER",
+          "assignees": [
+            {
+              "personId": "",
+              "username": "manual:1781340338743_qoryea",
+              "person": "น.อ.ไพบูลย์  นาสมจิตร",
+              "unit": "กทด.สปช.ทหาร",
+              "unitGroupCode": ""
+            }
+          ]
+        }
+      ],
+      "createdAt": "2026-06-13T08:45:38.748Z",
+      "updatedAt": "2026-06-13T08:45:38.748Z"
+    },
+    {
+      "id": "dutyDay_2026-06-20_HQ_RTARF",
+      "month": "2026-06",
+      "date": "2026-06-20",
+      "locationCode": "HQ_RTARF",
+      "note": "",
+      "roles": [
+        {
+          "dutyTypeCode": "SENIOR_OFFICER",
+          "assignees": [
+            {
+              "personId": "",
+              "username": "manual:1781340409723_s1wtmh",
+              "person": "น.ท.สุระกาล ....",
+              "unit": "กทด.สปช.ทหาร",
+              "unitGroupCode": ""
+            }
+          ]
+        }
+      ],
+      "createdAt": "2026-06-13T08:46:49.727Z",
+      "updatedAt": "2026-06-13T08:46:49.727Z"
+    }
+  ]
+}

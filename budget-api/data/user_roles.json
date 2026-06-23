@@ -1,0 +1,84 @@
+{
+  "roles": {
+    "EXEC": {
+      "name": "ผู้บริหาร",
+      "level": 3
+    },
+    "ADMIN": {
+      "name": "ผู้จัดการระบบ",
+      "level": 2
+    },
+    "USER": {
+      "name": "ผู้ใช้งาน",
+      "level": 1
+    },
+    "USER1": {
+      "name": "ผู้ใช้งาน กลุ่มวางแผนฯ",
+      "level": 11
+    },
+    "USER2": {
+      "name": "ผู้ใช้งาน กลุ่มบริหารงบประมาณ",
+      "level": 12
+    },
+    "USER3": {
+      "name": "ผู้ใช้งาน กลุ่มตรวจสอบงบประมาณ",
+      "level": 13
+    },
+    "USER4": {
+      "name": "ผู้ใช้งาน กลุ่ม กพร.",
+      "level": 14
+    }
+  },
+  "users": [
+    {
+      "personId": "1360301135",
+      "username": "paiboon.na",
+      "fullName": "น.อ.ไพบูลย์ นาสมจิตร ร.น.",
+      "authType": "LOCAL",
+      "password": "123456",
+      "role": "ADMIN",
+      "unitGroupCode": "6160000700",
+      "active": true
+    },
+    {
+      "personId": "ocgadmin",
+      "username": "ocgadmin@ocg",
+      "fullName": "น.อ.ไพบูลย์  นาสมจิตร",
+      "authType": "LOCAL",
+      "password": "123456",
+      "role": "ADMIN",
+      "unitGroupCode": "6160000000",
+      "active": true
+    },
+    {
+      "personId": "user13",
+      "username": "user13",
+      "authType": "LOCAL",
+      "password": "PAIboon@8858",
+      "role": "USER1",
+      "unitGroupCode": "6160000000",
+      "active": false
+    },
+    {
+      "personId": "139430154",
+      "username": "surakan.w",
+      "fullName": "น.ท.สุระกาล",
+      "authType": "LOCAL",
+      "password": "123456",
+      "role": "ADMIN",
+      "unitGroupCode": "6160000700",
+      "active": true
+    },
+    {
+      "personId": "admin",
+      "username": "admin",
+      "fullName": "น.อ.ไพบูลย์ นาสมจิตร",
+      "authType": "LOCAL",
+      "password": "123456",
+      "role": "ADMIN",
+      "unitGroupCode": "6160000700",
+      "active": true
+    }
+  ],
+  "defaultRole": "USER"
+}

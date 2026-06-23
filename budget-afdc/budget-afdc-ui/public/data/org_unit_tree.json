@@ -1,0 +1,2092 @@
+{
+  "metadata": {
+    "source_file": "นขต. นทพ update 070669.xlsx",
+    "title": "หน่วยขึ้นตรงของหน่วยบัญชาการทหารพัฒนา",
+    "generated_at": "2026-06-07T11:33:46",
+    "levels": [
+      {
+        "level": 1,
+        "level_name": "หน่วยงาน"
+      },
+      {
+        "level": 2,
+        "level_name": "หน่วยงาน นขต."
+      },
+      {
+        "level": 3,
+        "level_name": "หน่วยงานปฏิบัติ"
+      }
+    ],
+    "note": "parent_code ของหน่วยงานย่อยอ้างอิงรหัสหน่วยงาน นขต."
+  },
+  "filters": {
+    "หน่วยงาน": [
+      {
+        "code": "00",
+        "name": "นทพ.",
+        "id": "L1-00"
+      }
+    ],
+    "หน่วยงานรอง": [
+      {
+        "code": "01",
+        "name": "กกพ.บก.นทพ.",
+        "id": "L2-01",
+        "parent_code": "00",
+        "rtarf_code": null
+      },
+      {
+        "code": "02",
+        "name": "กขว.บก.นทพ.",
+        "id": "L2-02",
+        "parent_code": "00",
+        "rtarf_code": null
+      },
+      {
+        "code": "03",
+        "name": "กยก.บก.นทพ.",
+        "id": "L2-03",
+        "parent_code": "00",
+        "rtarf_code": null
+      },
+      {
+        "code": "04",
+        "name": "กกบ.บก.นทพ.",
+        "id": "L2-04",
+        "parent_code": "00",
+        "rtarf_code": null
+      },
+      {
+        "code": "05",
+        "name": "กกร.บก.นทพ.",
+        "id": "L2-05",
+        "parent_code": "00",
+        "rtarf_code": null
+      },
+      {
+        "code": "06",
+        "name": "กงป.บก.นทพ.",
+        "id": "L2-06",
+        "parent_code": "00",
+        "rtarf_code": null
+      },
+      {
+        "code": "07",
+        "name": "กกง.บก.นทพ.",
+        "id": "L2-07",
+        "parent_code": "00",
+        "rtarf_code": null
+      },
+      {
+        "code": "08",
+        "name": "กสส.บก.นทพ.",
+        "id": "L2-08",
+        "parent_code": "00",
+        "rtarf_code": null
+      },
+      {
+        "code": "09",
+        "name": "กกช.บก.นทพ.",
+        "id": "L2-09",
+        "parent_code": "00",
+        "rtarf_code": null
+      },
+      {
+        "code": "10",
+        "name": "สนภ.1 นทพ.",
+        "id": "L2-10",
+        "parent_code": "00",
+        "rtarf_code": "33"
+      },
+      {
+        "code": "20",
+        "name": "สนภ.2 นทพ.",
+        "id": "L2-20",
+        "parent_code": "00",
+        "rtarf_code": "34"
+      },
+      {
+        "code": "30",
+        "name": "สนภ.3 นทพ.",
+        "id": "L2-30",
+        "parent_code": "00",
+        "rtarf_code": "35"
+      },
+      {
+        "code": "40",
+        "name": "สนภ.4 นทพ.",
+        "id": "L2-40",
+        "parent_code": "00",
+        "rtarf_code": "36"
+      },
+      {
+        "code": "50",
+        "name": "สนภ.5 นทพ.",
+        "id": "L2-50",
+        "parent_code": "00",
+        "rtarf_code": "37"
+      },
+      {
+        "code": "60",
+        "name": "สทพ.นทพ.",
+        "id": "L2-60",
+        "parent_code": "00",
+        "rtarf_code": null
+      },
+      {
+        "code": "70",
+        "name": "สสน.นทพ.",
+        "id": "L2-70",
+        "parent_code": "00",
+        "rtarf_code": null
+      },
+      {
+        "code": "71",
+        "name": "ร้อย บก.นทพ.",
+        "id": "L2-71",
+        "parent_code": "00",
+        "rtarf_code": null
+      },
+      {
+        "code": "80",
+        "name": "กธก.บก.นทพ.",
+        "id": "L2-80",
+        "parent_code": "00",
+        "rtarf_code": null
+      },
+      {
+        "code": "82",
+        "name": "นพศ.นทพ.",
+        "id": "L2-82",
+        "parent_code": "00",
+        "rtarf_code": null
+      },
+      {
+        "code": "83",
+        "name": "สตส.นทพ.",
+        "id": "L2-83",
+        "parent_code": "00",
+        "rtarf_code": null
+      },
+      {
+        "code": "85",
+        "name": "ศฝภ.นทพ.",
+        "id": "L2-85",
+        "parent_code": "00",
+        "rtarf_code": null
+      },
+      {
+        "code": "90",
+        "name": "สนร.นทพ.",
+        "id": "L2-90",
+        "parent_code": "00",
+        "rtarf_code": null
+      }
+    ],
+    "หน่วยงานย่อย": [
+      {
+        "code": "11",
+        "name": "นพค.11",
+        "id": "L3-10-11",
+        "parent_code": "10"
+      },
+      {
+        "code": "12",
+        "name": "นพค.12",
+        "id": "L3-10-12",
+        "parent_code": "10"
+      },
+      {
+        "code": "13",
+        "name": "นพค.13",
+        "id": "L3-10-13",
+        "parent_code": "10"
+      },
+      {
+        "code": "14",
+        "name": "นพค.14",
+        "id": "L3-10-14",
+        "parent_code": "10"
+      },
+      {
+        "code": "15",
+        "name": "นพค.15",
+        "id": "L3-10-15",
+        "parent_code": "10"
+      },
+      {
+        "code": "16",
+        "name": "นพค.16",
+        "id": "L3-10-16",
+        "parent_code": "10"
+      },
+      {
+        "code": "18",
+        "name": "วส.934",
+        "id": "L3-10-18",
+        "parent_code": "10"
+      },
+      {
+        "code": "17",
+        "name": "ช.พัฒนา สนภ.1",
+        "id": "L3-10-17",
+        "parent_code": "10"
+      },
+      {
+        "code": "21",
+        "name": "นพค.21",
+        "id": "L3-20-21",
+        "parent_code": "20"
+      },
+      {
+        "code": "22",
+        "name": "นพค.22",
+        "id": "L3-20-22",
+        "parent_code": "20"
+      },
+      {
+        "code": "23",
+        "name": "นพค.23",
+        "id": "L3-20-23",
+        "parent_code": "20"
+      },
+      {
+        "code": "24",
+        "name": "นพค.24",
+        "id": "L3-20-24",
+        "parent_code": "20"
+      },
+      {
+        "code": "25",
+        "name": "นพค.25",
+        "id": "L3-20-25",
+        "parent_code": "20"
+      },
+      {
+        "code": "26",
+        "name": "นพค.26",
+        "id": "L3-20-26",
+        "parent_code": "20"
+      },
+      {
+        "code": "28",
+        "name": "วส.909",
+        "id": "L3-20-28",
+        "parent_code": "20"
+      },
+      {
+        "code": "27",
+        "name": "ช.พัฒนา สนภ.2",
+        "id": "L3-20-27",
+        "parent_code": "20"
+      },
+      {
+        "code": "31",
+        "name": "นพค.31",
+        "id": "L3-30-31",
+        "parent_code": "30"
+      },
+      {
+        "code": "32",
+        "name": "นพค.32",
+        "id": "L3-30-32",
+        "parent_code": "30"
+      },
+      {
+        "code": "33",
+        "name": "นพค.33",
+        "id": "L3-30-33",
+        "parent_code": "30"
+      },
+      {
+        "code": "34",
+        "name": "นพค.34",
+        "id": "L3-30-34",
+        "parent_code": "30"
+      },
+      {
+        "code": "35",
+        "name": "นพค.35",
+        "id": "L3-30-35",
+        "parent_code": "30"
+      },
+      {
+        "code": "36",
+        "name": "นพค.36",
+        "id": "L3-30-36",
+        "parent_code": "30"
+      },
+      {
+        "code": "38",
+        "name": "วส.914",
+        "id": "L3-30-38",
+        "parent_code": "30"
+      },
+      {
+        "code": "37",
+        "name": "ช.พัฒนา สนภ.3",
+        "id": "L3-30-37",
+        "parent_code": "30"
+      },
+      {
+        "code": "41",
+        "name": "นพค.41",
+        "id": "L3-40-41",
+        "parent_code": "40"
+      },
+      {
+        "code": "42",
+        "name": "นพค.42",
+        "id": "L3-40-42",
+        "parent_code": "40"
+      },
+      {
+        "code": "43",
+        "name": "นพค.43",
+        "id": "L3-40-43",
+        "parent_code": "40"
+      },
+      {
+        "code": "44",
+        "name": "นพค.44",
+        "id": "L3-40-44",
+        "parent_code": "40"
+      },
+      {
+        "code": "45",
+        "name": "นพค.45",
+        "id": "L3-40-45",
+        "parent_code": "40"
+      },
+      {
+        "code": "46",
+        "name": "นพค.46",
+        "id": "L3-40-46",
+        "parent_code": "40"
+      },
+      {
+        "code": "48",
+        "name": "วส.912",
+        "id": "L3-40-48",
+        "parent_code": "40"
+      },
+      {
+        "code": "47",
+        "name": "ช.พัฒนา สนภ.4",
+        "id": "L3-40-47",
+        "parent_code": "40"
+      },
+      {
+        "code": "51",
+        "name": "นพค.51",
+        "id": "L3-50-51",
+        "parent_code": "50"
+      },
+      {
+        "code": "52",
+        "name": "นพค.52",
+        "id": "L3-50-52",
+        "parent_code": "50"
+      },
+      {
+        "code": "53",
+        "name": "นพค.53",
+        "id": "L3-50-53",
+        "parent_code": "50"
+      },
+      {
+        "code": "54",
+        "name": "นพค.54",
+        "id": "L3-50-54",
+        "parent_code": "50"
+      },
+      {
+        "code": "55",
+        "name": "นพค.55",
+        "id": "L3-50-55",
+        "parent_code": "50"
+      },
+      {
+        "code": "56",
+        "name": "นพค.56",
+        "id": "L3-50-56",
+        "parent_code": "50"
+      },
+      {
+        "code": "58",
+        "name": "วส.921",
+        "id": "L3-50-58",
+        "parent_code": "50"
+      },
+      {
+        "code": "57",
+        "name": "ช.พัฒนา สนภ.5",
+        "id": "L3-50-57",
+        "parent_code": "50"
+      },
+      {
+        "code": "67",
+        "name": "กกส.สทพ.นทพ.",
+        "id": "L3-60-67",
+        "parent_code": "60"
+      },
+      {
+        "code": "66",
+        "name": "กสข.สทพ.นทพ.",
+        "id": "L3-60-66",
+        "parent_code": "60"
+      },
+      {
+        "code": "61",
+        "name": "นกส.1 สทพ.นทพ.",
+        "id": "L3-60-61-R61",
+        "parent_code": "60"
+      },
+      {
+        "code": "62",
+        "name": "นกส.2 สทพ.นทพ.",
+        "id": "L3-60-62",
+        "parent_code": "60"
+      },
+      {
+        "code": "63",
+        "name": "นกส.3 สทพ.นทพ.",
+        "id": "L3-60-63",
+        "parent_code": "60"
+      },
+      {
+        "code": "61",
+        "name": "นกส.4 สทพ.นทพ.",
+        "id": "L3-60-61-R64",
+        "parent_code": "60"
+      },
+      {
+        "code": "65",
+        "name": "นกส.5 สทพ.นทพ.",
+        "id": "L3-60-65",
+        "parent_code": "60"
+      }
+    ]
+  },
+  "tree": [
+    {
+      "id": "L1-00",
+      "code": "00",
+      "name": "นทพ.",
+      "level": 1,
+      "level_name": "หน่วยงาน",
+      "parent_id": null,
+      "parent_code": null,
+      "rtarf_code": "21",
+      "source_row": 3,
+      "children": [
+        {
+          "id": "L2-01",
+          "code": "01",
+          "name": "กกพ.บก.นทพ.",
+          "level": 2,
+          "level_name": "หน่วยงานรอง",
+          "parent_id": "L1-00",
+          "parent_code": "00",
+          "rtarf_code": null,
+          "source_row": 4,
+          "children": []
+        },
+        {
+          "id": "L2-02",
+          "code": "02",
+          "name": "กขว.บก.นทพ.",
+          "level": 2,
+          "level_name": "หน่วยงานรอง",
+          "parent_id": "L1-00",
+          "parent_code": "00",
+          "rtarf_code": null,
+          "source_row": 5,
+          "children": []
+        },
+        {
+          "id": "L2-03",
+          "code": "03",
+          "name": "กยก.บก.นทพ.",
+          "level": 2,
+          "level_name": "หน่วยงานรอง",
+          "parent_id": "L1-00",
+          "parent_code": "00",
+          "rtarf_code": null,
+          "source_row": 6,
+          "children": []
+        },
+        {
+          "id": "L2-04",
+          "code": "04",
+          "name": "กกบ.บก.นทพ.",
+          "level": 2,
+          "level_name": "หน่วยงานรอง",
+          "parent_id": "L1-00",
+          "parent_code": "00",
+          "rtarf_code": null,
+          "source_row": 7,
+          "children": []
+        },
+        {
+          "id": "L2-05",
+          "code": "05",
+          "name": "กกร.บก.นทพ.",
+          "level": 2,
+          "level_name": "หน่วยงานรอง",
+          "parent_id": "L1-00",
+          "parent_code": "00",
+          "rtarf_code": null,
+          "source_row": 8,
+          "children": []
+        },
+        {
+          "id": "L2-06",
+          "code": "06",
+          "name": "กงป.บก.นทพ.",
+          "level": 2,
+          "level_name": "หน่วยงานรอง",
+          "parent_id": "L1-00",
+          "parent_code": "00",
+          "rtarf_code": null,
+          "source_row": 9,
+          "children": []
+        },
+        {
+          "id": "L2-07",
+          "code": "07",
+          "name": "กกง.บก.นทพ.",
+          "level": 2,
+          "level_name": "หน่วยงานรอง",
+          "parent_id": "L1-00",
+          "parent_code": "00",
+          "rtarf_code": null,
+          "source_row": 10,
+          "children": []
+        },
+        {
+          "id": "L2-08",
+          "code": "08",
+          "name": "กสส.บก.นทพ.",
+          "level": 2,
+          "level_name": "หน่วยงานรอง",
+          "parent_id": "L1-00",
+          "parent_code": "00",
+          "rtarf_code": null,
+          "source_row": 11,
+          "children": []
+        },
+        {
+          "id": "L2-09",
+          "code": "09",
+          "name": "กกช.บก.นทพ.",
+          "level": 2,
+          "level_name": "หน่วยงานรอง",
+          "parent_id": "L1-00",
+          "parent_code": "00",
+          "rtarf_code": null,
+          "source_row": 12,
+          "children": []
+        },
+        {
+          "id": "L2-10",
+          "code": "10",
+          "name": "สนภ.1 นทพ.",
+          "level": 2,
+          "level_name": "หน่วยงานรอง",
+          "parent_id": "L1-00",
+          "parent_code": "00",
+          "rtarf_code": "33",
+          "source_row": 13,
+          "children": [
+            {
+              "id": "L3-10-11",
+              "code": "11",
+              "name": "นพค.11",
+              "level": 3,
+              "level_name": "หน่วยงานย่อย",
+              "parent_id": "L2-10",
+              "parent_code": "10",
+              "rtarf_code": null,
+              "source_row": 14,
+              "children": []
+            },
+            {
+              "id": "L3-10-12",
+              "code": "12",
+              "name": "นพค.12",
+              "level": 3,
+              "level_name": "หน่วยงานย่อย",
+              "parent_id": "L2-10",
+              "parent_code": "10",
+              "rtarf_code": null,
+              "source_row": 15,
+              "children": []
+            },
+            {
+              "id": "L3-10-13",
+              "code": "13",
+              "name": "นพค.13",
+              "level": 3,
+              "level_name": "หน่วยงานย่อย",
+              "parent_id": "L2-10",
+              "parent_code": "10",
+              "rtarf_code": null,
+              "source_row": 16,
+              "children": []
+            },
+            {
+              "id": "L3-10-14",
+              "code": "14",
+              "name": "นพค.14",
+              "level": 3,
+              "level_name": "หน่วยงานย่อย",
+              "parent_id": "L2-10",
+              "parent_code": "10",
+              "rtarf_code": null,
+              "source_row": 17,
+              "children": []
+            },
+            {
+              "id": "L3-10-15",
+              "code": "15",
+              "name": "นพค.15",
+              "level": 3,
+              "level_name": "หน่วยงานย่อย",
+              "parent_id": "L2-10",
+              "parent_code": "10",
+              "rtarf_code": null,
+              "source_row": 18,
+              "children": []
+            },
+            {
+              "id": "L3-10-16",
+              "code": "16",
+              "name": "นพค.16",
+              "level": 3,
+              "level_name": "หน่วยงานย่อย",
+              "parent_id": "L2-10",
+              "parent_code": "10",
+              "rtarf_code": null,
+              "source_row": 19,
+              "children": []
+            },
+            {
+              "id": "L3-10-18",
+              "code": "18",
+              "name": "วส.934",
+              "level": 3,
+              "level_name": "หน่วยงานย่อย",
+              "parent_id": "L2-10",
+              "parent_code": "10",
+              "rtarf_code": null,
+              "source_row": 20,
+              "children": []
+            },
+            {
+              "id": "L3-10-17",
+              "code": "17",
+              "name": "ช.พัฒนา สนภ.1",
+              "level": 3,
+              "level_name": "หน่วยงานย่อย",
+              "parent_id": "L2-10",
+              "parent_code": "10",
+              "rtarf_code": null,
+              "source_row": 21,
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "L2-20",
+          "code": "20",
+          "name": "สนภ.2 นทพ.",
+          "level": 2,
+          "level_name": "หน่วยงานรอง",
+          "parent_id": "L1-00",
+          "parent_code": "00",
+          "rtarf_code": "34",
+          "source_row": 22,
+          "children": [
+            {
+              "id": "L3-20-21",
+              "code": "21",
+              "name": "นพค.21",
+              "level": 3,
+              "level_name": "หน่วยงานย่อย",
+              "parent_id": "L2-20",
+              "parent_code": "20",
+              "rtarf_code": null,
+              "source_row": 23,
+              "children": []
+            },
+            {
+              "id": "L3-20-22",
+              "code": "22",
+              "name": "นพค.22",
+              "level": 3,
+              "level_name": "หน่วยงานย่อย",
+              "parent_id": "L2-20",
+              "parent_code": "20",
+              "rtarf_code": null,
+              "source_row": 24,
+              "children": []
+            },
+            {
+              "id": "L3-20-23",
+              "code": "23",
+              "name": "นพค.23",
+              "level": 3,
+              "level_name": "หน่วยงานย่อย",
+              "parent_id": "L2-20",
+              "parent_code": "20",
+              "rtarf_code": null,
+              "source_row": 25,
+              "children": []
+            },
+            {
+              "id": "L3-20-24",
+              "code": "24",
+              "name": "นพค.24",
+              "level": 3,
+              "level_name": "หน่วยงานย่อย",
+              "parent_id": "L2-20",
+              "parent_code": "20",
+              "rtarf_code": null,
+              "source_row": 26,
+              "children": []
+            },
+            {
+              "id": "L3-20-25",
+              "code": "25",
+              "name": "นพค.25",
+              "level": 3,
+              "level_name": "หน่วยงานย่อย",
+              "parent_id": "L2-20",
+              "parent_code": "20",
+              "rtarf_code": null,
+              "source_row": 27,
+              "children": []
+            },
+            {
+              "id": "L3-20-26",
+              "code": "26",
+              "name": "นพค.26",
+              "level": 3,
+              "level_name": "หน่วยงานย่อย",
+              "parent_id": "L2-20",
+              "parent_code": "20",
+              "rtarf_code": null,
+              "source_row": 28,
+              "children": []
+            },
+            {
+              "id": "L3-20-28",
+              "code": "28",
+              "name": "วส.909",
+              "level": 3,
+              "level_name": "หน่วยงานย่อย",
+              "parent_id": "L2-20",
+              "parent_code": "20",
+              "rtarf_code": null,
+              "source_row": 29,
+              "children": []
+            },
+            {
+              "id": "L3-20-27",
+              "code": "27",
+              "name": "ช.พัฒนา สนภ.2",
+              "level": 3,
+              "level_name": "หน่วยงานย่อย",
+              "parent_id": "L2-20",
+              "parent_code": "20",
+              "rtarf_code": null,
+              "source_row": 30,
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "L2-30",
+          "code": "30",
+          "name": "สนภ.3 นทพ.",
+          "level": 2,
+          "level_name": "หน่วยงานรอง",
+          "parent_id": "L1-00",
+          "parent_code": "00",
+          "rtarf_code": "35",
+          "source_row": 31,
+          "children": [
+            {
+              "id": "L3-30-31",
+              "code": "31",
+              "name": "นพค.31",
+              "level": 3,
+              "level_name": "หน่วยงานย่อย",
+              "parent_id": "L2-30",
+              "parent_code": "30",
+              "rtarf_code": null,
+              "source_row": 32,
+              "children": []
+            },
+            {
+              "id": "L3-30-32",
+              "code": "32",
+              "name": "นพค.32",
+              "level": 3,
+              "level_name": "หน่วยงานย่อย",
+              "parent_id": "L2-30",
+              "parent_code": "30",
+              "rtarf_code": null,
+              "source_row": 33,
+              "children": []
+            },
+            {
+              "id": "L3-30-33",
+              "code": "33",
+              "name": "นพค.33",
+              "level": 3,
+              "level_name": "หน่วยงานย่อย",
+              "parent_id": "L2-30",
+              "parent_code": "30",
+              "rtarf_code": null,
+              "source_row": 34,
+              "children": []
+            },
+            {
+              "id": "L3-30-34",
+              "code": "34",
+              "name": "นพค.34",
+              "level": 3,
+              "level_name": "หน่วยงานย่อย",
+              "parent_id": "L2-30",
+              "parent_code": "30",
+              "rtarf_code": null,
+              "source_row": 35,
+              "children": []
+            },
+            {
+              "id": "L3-30-35",
+              "code": "35",
+              "name": "นพค.35",
+              "level": 3,
+              "level_name": "หน่วยงานย่อย",
+              "parent_id": "L2-30",
+              "parent_code": "30",
+              "rtarf_code": null,
+              "source_row": 36,
+              "children": []
+            },
+            {
+              "id": "L3-30-36",
+              "code": "36",
+              "name": "นพค.36",
+              "level": 3,
+              "level_name": "หน่วยงานย่อย",
+              "parent_id": "L2-30",
+              "parent_code": "30",
+              "rtarf_code": null,
+              "source_row": 37,
+              "children": []
+            },
+            {
+              "id": "L3-30-38",
+              "code": "38",
+              "name": "วส.914",
+              "level": 3,
+              "level_name": "หน่วยงานย่อย",
+              "parent_id": "L2-30",
+              "parent_code": "30",
+              "rtarf_code": null,
+              "source_row": 38,
+              "children": []
+            },
+            {
+              "id": "L3-30-37",
+              "code": "37",
+              "name": "ช.พัฒนา สนภ.3",
+              "level": 3,
+              "level_name": "หน่วยงานย่อย",
+              "parent_id": "L2-30",
+              "parent_code": "30",
+              "rtarf_code": null,
+              "source_row": 39,
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "L2-40",
+          "code": "40",
+          "name": "สนภ.4 นทพ.",
+          "level": 2,
+          "level_name": "หน่วยงานรอง",
+          "parent_id": "L1-00",
+          "parent_code": "00",
+          "rtarf_code": "36",
+          "source_row": 40,
+          "children": [
+            {
+              "id": "L3-40-41",
+              "code": "41",
+              "name": "นพค.41",
+              "level": 3,
+              "level_name": "หน่วยงานย่อย",
+              "parent_id": "L2-40",
+              "parent_code": "40",
+              "rtarf_code": null,
+              "source_row": 41,
+              "children": []
+            },
+            {
+              "id": "L3-40-42",
+              "code": "42",
+              "name": "นพค.42",
+              "level": 3,
+              "level_name": "หน่วยงานย่อย",
+              "parent_id": "L2-40",
+              "parent_code": "40",
+              "rtarf_code": null,
+              "source_row": 42,
+              "children": []
+            },
+            {
+              "id": "L3-40-43",
+              "code": "43",
+              "name": "นพค.43",
+              "level": 3,
+              "level_name": "หน่วยงานย่อย",
+              "parent_id": "L2-40",
+              "parent_code": "40",
+              "rtarf_code": null,
+              "source_row": 43,
+              "children": []
+            },
+            {
+              "id": "L3-40-44",
+              "code": "44",
+              "name": "นพค.44",
+              "level": 3,
+              "level_name": "หน่วยงานย่อย",
+              "parent_id": "L2-40",
+              "parent_code": "40",
+              "rtarf_code": null,
+              "source_row": 44,
+              "children": []
+            },
+            {
+              "id": "L3-40-45",
+              "code": "45",
+              "name": "นพค.45",
+              "level": 3,
+              "level_name": "หน่วยงานย่อย",
+              "parent_id": "L2-40",
+              "parent_code": "40",
+              "rtarf_code": null,
+              "source_row": 45,
+              "children": []
+            },
+            {
+              "id": "L3-40-46",
+              "code": "46",
+              "name": "นพค.46",
+              "level": 3,
+              "level_name": "หน่วยงานย่อย",
+              "parent_id": "L2-40",
+              "parent_code": "40",
+              "rtarf_code": null,
+              "source_row": 46,
+              "children": []
+            },
+            {
+              "id": "L3-40-48",
+              "code": "48",
+              "name": "วส.912",
+              "level": 3,
+              "level_name": "หน่วยงานย่อย",
+              "parent_id": "L2-40",
+              "parent_code": "40",
+              "rtarf_code": null,
+              "source_row": 47,
+              "children": []
+            },
+            {
+              "id": "L3-40-47",
+              "code": "47",
+              "name": "ช.พัฒนา สนภ.4",
+              "level": 3,
+              "level_name": "หน่วยงานย่อย",
+              "parent_id": "L2-40",
+              "parent_code": "40",
+              "rtarf_code": null,
+              "source_row": 48,
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "L2-50",
+          "code": "50",
+          "name": "สนภ.5 นทพ.",
+          "level": 2,
+          "level_name": "หน่วยงานรอง",
+          "parent_id": "L1-00",
+          "parent_code": "00",
+          "rtarf_code": "37",
+          "source_row": 49,
+          "children": [
+            {
+              "id": "L3-50-51",
+              "code": "51",
+              "name": "นพค.51",
+              "level": 3,
+              "level_name": "หน่วยงานย่อย",
+              "parent_id": "L2-50",
+              "parent_code": "50",
+              "rtarf_code": null,
+              "source_row": 50,
+              "children": []
+            },
+            {
+              "id": "L3-50-52",
+              "code": "52",
+              "name": "นพค.52",
+              "level": 3,
+              "level_name": "หน่วยงานย่อย",
+              "parent_id": "L2-50",
+              "parent_code": "50",
+              "rtarf_code": null,
+              "source_row": 51,
+              "children": []
+            },
+            {
+              "id": "L3-50-53",
+              "code": "53",
+              "name": "นพค.53",
+              "level": 3,
+              "level_name": "หน่วยงานย่อย",
+              "parent_id": "L2-50",
+              "parent_code": "50",
+              "rtarf_code": null,
+              "source_row": 52,
+              "children": []
+            },
+            {
+              "id": "L3-50-54",
+              "code": "54",
+              "name": "นพค.54",
+              "level": 3,
+              "level_name": "หน่วยงานย่อย",
+              "parent_id": "L2-50",
+              "parent_code": "50",
+              "rtarf_code": null,
+              "source_row": 53,
+              "children": []
+            },
+            {
+              "id": "L3-50-55",
+              "code": "55",
+              "name": "นพค.55",
+              "level": 3,
+              "level_name": "หน่วยงานย่อย",
+              "parent_id": "L2-50",
+              "parent_code": "50",
+              "rtarf_code": null,
+              "source_row": 54,
+              "children": []
+            },
+            {
+              "id": "L3-50-56",
+              "code": "56",
+              "name": "นพค.56",
+              "level": 3,
+              "level_name": "หน่วยงานย่อย",
+              "parent_id": "L2-50",
+              "parent_code": "50",
+              "rtarf_code": null,
+              "source_row": 55,
+              "children": []
+            },
+            {
+              "id": "L3-50-58",
+              "code": "58",
+              "name": "วส.921",
+              "level": 3,
+              "level_name": "หน่วยงานย่อย",
+              "parent_id": "L2-50",
+              "parent_code": "50",
+              "rtarf_code": null,
+              "source_row": 56,
+              "children": []
+            },
+            {
+              "id": "L3-50-57",
+              "code": "57",
+              "name": "ช.พัฒนา สนภ.5",
+              "level": 3,
+              "level_name": "หน่วยงานย่อย",
+              "parent_id": "L2-50",
+              "parent_code": "50",
+              "rtarf_code": null,
+              "source_row": 57,
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "L2-60",
+          "code": "60",
+          "name": "สทพ.นทพ.",
+          "level": 2,
+          "level_name": "หน่วยงานรอง",
+          "parent_id": "L1-00",
+          "parent_code": "00",
+          "rtarf_code": null,
+          "source_row": 58,
+          "children": [
+            {
+              "id": "L3-60-67",
+              "code": "67",
+              "name": "กกส.สทพ.นทพ.",
+              "level": 3,
+              "level_name": "หน่วยงานย่อย",
+              "parent_id": "L2-60",
+              "parent_code": "60",
+              "rtarf_code": null,
+              "source_row": 59,
+              "children": []
+            },
+            {
+              "id": "L3-60-66",
+              "code": "66",
+              "name": "กสข.สทพ.นทพ.",
+              "level": 3,
+              "level_name": "หน่วยงานย่อย",
+              "parent_id": "L2-60",
+              "parent_code": "60",
+              "rtarf_code": null,
+              "source_row": 60,
+              "children": []
+            },
+            {
+              "id": "L3-60-61-R61",
+              "code": "61",
+              "name": "นกส.1 สทพ.นทพ.",
+              "level": 3,
+              "level_name": "หน่วยงานย่อย",
+              "parent_id": "L2-60",
+              "parent_code": "60",
+              "rtarf_code": null,
+              "source_row": 61,
+              "children": []
+            },
+            {
+              "id": "L3-60-62",
+              "code": "62",
+              "name": "นกส.2 สทพ.นทพ.",
+              "level": 3,
+              "level_name": "หน่วยงานย่อย",
+              "parent_id": "L2-60",
+              "parent_code": "60",
+              "rtarf_code": null,
+              "source_row": 62,
+              "children": []
+            },
+            {
+              "id": "L3-60-63",
+              "code": "63",
+              "name": "นกส.3 สทพ.นทพ.",
+              "level": 3,
+              "level_name": "หน่วยงานย่อย",
+              "parent_id": "L2-60",
+              "parent_code": "60",
+              "rtarf_code": null,
+              "source_row": 63,
+              "children": []
+            },
+            {
+              "id": "L3-60-61-R64",
+              "code": "61",
+              "name": "นกส.4 สทพ.นทพ.",
+              "level": 3,
+              "level_name": "หน่วยงานย่อย",
+              "parent_id": "L2-60",
+              "parent_code": "60",
+              "rtarf_code": null,
+              "source_row": 64,
+              "children": []
+            },
+            {
+              "id": "L3-60-65",
+              "code": "65",
+              "name": "นกส.5 สทพ.นทพ.",
+              "level": 3,
+              "level_name": "หน่วยงานย่อย",
+              "parent_id": "L2-60",
+              "parent_code": "60",
+              "rtarf_code": null,
+              "source_row": 65,
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "L2-70",
+          "code": "70",
+          "name": "สสน.นทพ.",
+          "level": 2,
+          "level_name": "หน่วยงานรอง",
+          "parent_id": "L1-00",
+          "parent_code": "00",
+          "rtarf_code": null,
+          "source_row": 66,
+          "children": []
+        },
+        {
+          "id": "L2-71",
+          "code": "71",
+          "name": "ร้อย บก.นทพ.",
+          "level": 2,
+          "level_name": "หน่วยงานรอง",
+          "parent_id": "L1-00",
+          "parent_code": "00",
+          "rtarf_code": null,
+          "source_row": 67,
+          "children": []
+        },
+        {
+          "id": "L2-80",
+          "code": "80",
+          "name": "กธก.บก.นทพ.",
+          "level": 2,
+          "level_name": "หน่วยงานรอง",
+          "parent_id": "L1-00",
+          "parent_code": "00",
+          "rtarf_code": null,
+          "source_row": 68,
+          "children": []
+        },
+        {
+          "id": "L2-82",
+          "code": "82",
+          "name": "นพศ.นทพ.",
+          "level": 2,
+          "level_name": "หน่วยงานรอง",
+          "parent_id": "L1-00",
+          "parent_code": "00",
+          "rtarf_code": null,
+          "source_row": 69,
+          "children": []
+        },
+        {
+          "id": "L2-83",
+          "code": "83",
+          "name": "สตส.นทพ.",
+          "level": 2,
+          "level_name": "หน่วยงานรอง",
+          "parent_id": "L1-00",
+          "parent_code": "00",
+          "rtarf_code": null,
+          "source_row": 70,
+          "children": []
+        },
+        {
+          "id": "L2-85",
+          "code": "85",
+          "name": "ศฝภ.นทพ.",
+          "level": 2,
+          "level_name": "หน่วยงานรอง",
+          "parent_id": "L1-00",
+          "parent_code": "00",
+          "rtarf_code": null,
+          "source_row": 71,
+          "children": []
+        },
+        {
+          "id": "L2-90",
+          "code": "90",
+          "name": "สนร.นทพ.",
+          "level": 2,
+          "level_name": "หน่วยงานรอง",
+          "parent_id": "L1-00",
+          "parent_code": "00",
+          "rtarf_code": null,
+          "source_row": 72,
+          "children": []
+        }
+      ]
+    }
+  ],
+  "flat": [
+    {
+      "id": "L1-00",
+      "code": "00",
+      "name": "นทพ.",
+      "level": 1,
+      "level_name": "หน่วยงาน",
+      "parent_id": null,
+      "parent_code": null,
+      "rtarf_code": "21",
+      "source_row": 3
+    },
+    {
+      "id": "L2-01",
+      "code": "01",
+      "name": "กกพ.บก.นทพ.",
+      "level": 2,
+      "level_name": "หน่วยงานรอง",
+      "parent_id": "L1-00",
+      "parent_code": "00",
+      "rtarf_code": null,
+      "source_row": 4
+    },
+    {
+      "id": "L2-02",
+      "code": "02",
+      "name": "กขว.บก.นทพ.",
+      "level": 2,
+      "level_name": "หน่วยงานรอง",
+      "parent_id": "L1-00",
+      "parent_code": "00",
+      "rtarf_code": null,
+      "source_row": 5
+    },
+    {
+      "id": "L2-03",
+      "code": "03",
+      "name": "กยก.บก.นทพ.",
+      "level": 2,
+      "level_name": "หน่วยงานรอง",
+      "parent_id": "L1-00",
+      "parent_code": "00",
+      "rtarf_code": null,
+      "source_row": 6
+    },
+    {
+      "id": "L2-04",
+      "code": "04",
+      "name": "กกบ.บก.นทพ.",
+      "level": 2,
+      "level_name": "หน่วยงานรอง",
+      "parent_id": "L1-00",
+      "parent_code": "00",
+      "rtarf_code": null,
+      "source_row": 7
+    },
+    {
+      "id": "L2-05",
+      "code": "05",
+      "name": "กกร.บก.นทพ.",
+      "level": 2,
+      "level_name": "หน่วยงานรอง",
+      "parent_id": "L1-00",
+      "parent_code": "00",
+      "rtarf_code": null,
+      "source_row": 8
+    },
+    {
+      "id": "L2-06",
+      "code": "06",
+      "name": "กงป.บก.นทพ.",
+      "level": 2,
+      "level_name": "หน่วยงานรอง",
+      "parent_id": "L1-00",
+      "parent_code": "00",
+      "rtarf_code": null,
+      "source_row": 9
+    },
+    {
+      "id": "L2-07",
+      "code": "07",
+      "name": "กกง.บก.นทพ.",
+      "level": 2,
+      "level_name": "หน่วยงานรอง",
+      "parent_id": "L1-00",
+      "parent_code": "00",
+      "rtarf_code": null,
+      "source_row": 10
+    },
+    {
+      "id": "L2-08",
+      "code": "08",
+      "name": "กสส.บก.นทพ.",
+      "level": 2,
+      "level_name": "หน่วยงานรอง",
+      "parent_id": "L1-00",
+      "parent_code": "00",
+      "rtarf_code": null,
+      "source_row": 11
+    },
+    {
+      "id": "L2-09",
+      "code": "09",
+      "name": "กกช.บก.นทพ.",
+      "level": 2,
+      "level_name": "หน่วยงานรอง",
+      "parent_id": "L1-00",
+      "parent_code": "00",
+      "rtarf_code": null,
+      "source_row": 12
+    },
+    {
+      "id": "L2-10",
+      "code": "10",
+      "name": "สนภ.1 นทพ.",
+      "level": 2,
+      "level_name": "หน่วยงานรอง",
+      "parent_id": "L1-00",
+      "parent_code": "00",
+      "rtarf_code": "33",
+      "source_row": 13
+    },
+    {
+      "id": "L2-20",
+      "code": "20",
+      "name": "สนภ.2 นทพ.",
+      "level": 2,
+      "level_name": "หน่วยงานรอง",
+      "parent_id": "L1-00",
+      "parent_code": "00",
+      "rtarf_code": "34",
+      "source_row": 22
+    },
+    {
+      "id": "L2-30",
+      "code": "30",
+      "name": "สนภ.3 นทพ.",
+      "level": 2,
+      "level_name": "หน่วยงานรอง",
+      "parent_id": "L1-00",
+      "parent_code": "00",
+      "rtarf_code": "35",
+      "source_row": 31
+    },
+    {
+      "id": "L2-40",
+      "code": "40",
+      "name": "สนภ.4 นทพ.",
+      "level": 2,
+      "level_name": "หน่วยงานรอง",
+      "parent_id": "L1-00",
+      "parent_code": "00",
+      "rtarf_code": "36",
+      "source_row": 40
+    },
+    {
+      "id": "L2-50",
+      "code": "50",
+      "name": "สนภ.5 นทพ.",
+      "level": 2,
+      "level_name": "หน่วยงานรอง",
+      "parent_id": "L1-00",
+      "parent_code": "00",
+      "rtarf_code": "37",
+      "source_row": 49
+    },
+    {
+      "id": "L2-60",
+      "code": "60",
+      "name": "สทพ.นทพ.",
+      "level": 2,
+      "level_name": "หน่วยงานรอง",
+      "parent_id": "L1-00",
+      "parent_code": "00",
+      "rtarf_code": null,
+      "source_row": 58
+    },
+    {
+      "id": "L2-70",
+      "code": "70",
+      "name": "สสน.นทพ.",
+      "level": 2,
+      "level_name": "หน่วยงานรอง",
+      "parent_id": "L1-00",
+      "parent_code": "00",
+      "rtarf_code": null,
+      "source_row": 66
+    },
+    {
+      "id": "L2-71",
+      "code": "71",
+      "name": "ร้อย บก.นทพ.",
+      "level": 2,
+      "level_name": "หน่วยงานรอง",
+      "parent_id": "L1-00",
+      "parent_code": "00",
+      "rtarf_code": null,
+      "source_row": 67
+    },
+    {
+      "id": "L2-80",
+      "code": "80",
+      "name": "กธก.บก.นทพ.",
+      "level": 2,
+      "level_name": "หน่วยงานรอง",
+      "parent_id": "L1-00",
+      "parent_code": "00",
+      "rtarf_code": null,
+      "source_row": 68
+    },
+    {
+      "id": "L2-82",
+      "code": "82",
+      "name": "นพศ.นทพ.",
+      "level": 2,
+      "level_name": "หน่วยงานรอง",
+      "parent_id": "L1-00",
+      "parent_code": "00",
+      "rtarf_code": null,
+      "source_row": 69
+    },
+    {
+      "id": "L2-83",
+      "code": "83",
+      "name": "สตส.นทพ.",
+      "level": 2,
+      "level_name": "หน่วยงานรอง",
+      "parent_id": "L1-00",
+      "parent_code": "00",
+      "rtarf_code": null,
+      "source_row": 70
+    },
+    {
+      "id": "L2-85",
+      "code": "85",
+      "name": "ศฝภ.นทพ.",
+      "level": 2,
+      "level_name": "หน่วยงานรอง",
+      "parent_id": "L1-00",
+      "parent_code": "00",
+      "rtarf_code": null,
+      "source_row": 71
+    },
+    {
+      "id": "L2-90",
+      "code": "90",
+      "name": "สนร.นทพ.",
+      "level": 2,
+      "level_name": "หน่วยงานรอง",
+      "parent_id": "L1-00",
+      "parent_code": "00",
+      "rtarf_code": null,
+      "source_row": 72
+    },
+    {
+      "id": "L3-10-11",
+      "code": "11",
+      "name": "นพค.11",
+      "level": 3,
+      "level_name": "หน่วยงานย่อย",
+      "parent_id": "L2-10",
+      "parent_code": "10",
+      "rtarf_code": null,
+      "source_row": 14
+    },
+    {
+      "id": "L3-10-12",
+      "code": "12",
+      "name": "นพค.12",
+      "level": 3,
+      "level_name": "หน่วยงานย่อย",
+      "parent_id": "L2-10",
+      "parent_code": "10",
+      "rtarf_code": null,
+      "source_row": 15
+    },
+    {
+      "id": "L3-10-13",
+      "code": "13",
+      "name": "นพค.13",
+      "level": 3,
+      "level_name": "หน่วยงานย่อย",
+      "parent_id": "L2-10",
+      "parent_code": "10",
+      "rtarf_code": null,
+      "source_row": 16
+    },
+    {
+      "id": "L3-10-14",
+      "code": "14",
+      "name": "นพค.14",
+      "level": 3,
+      "level_name": "หน่วยงานย่อย",
+      "parent_id": "L2-10",
+      "parent_code": "10",
+      "rtarf_code": null,
+      "source_row": 17
+    },
+    {
+      "id": "L3-10-15",
+      "code": "15",
+      "name": "นพค.15",
+      "level": 3,
+      "level_name": "หน่วยงานย่อย",
+      "parent_id": "L2-10",
+      "parent_code": "10",
+      "rtarf_code": null,
+      "source_row": 18
+    },
+    {
+      "id": "L3-10-16",
+      "code": "16",
+      "name": "นพค.16",
+      "level": 3,
+      "level_name": "หน่วยงานย่อย",
+      "parent_id": "L2-10",
+      "parent_code": "10",
+      "rtarf_code": null,
+      "source_row": 19
+    },
+    {
+      "id": "L3-10-18",
+      "code": "18",
+      "name": "วส.934",
+      "level": 3,
+      "level_name": "หน่วยงานย่อย",
+      "parent_id": "L2-10",
+      "parent_code": "10",
+      "rtarf_code": null,
+      "source_row": 20
+    },
+    {
+      "id": "L3-10-17",
+      "code": "17",
+      "name": "ช.พัฒนา สนภ.1",
+      "level": 3,
+      "level_name": "หน่วยงานย่อย",
+      "parent_id": "L2-10",
+      "parent_code": "10",
+      "rtarf_code": null,
+      "source_row": 21
+    },
+    {
+      "id": "L3-20-21",
+      "code": "21",
+      "name": "นพค.21",
+      "level": 3,
+      "level_name": "หน่วยงานย่อย",
+      "parent_id": "L2-20",
+      "parent_code": "20",
+      "rtarf_code": null,
+      "source_row": 23
+    },
+    {
+      "id": "L3-20-22",
+      "code": "22",
+      "name": "นพค.22",
+      "level": 3,
+      "level_name": "หน่วยงานย่อย",
+      "parent_id": "L2-20",
+      "parent_code": "20",
+      "rtarf_code": null,
+      "source_row": 24
+    },
+    {
+      "id": "L3-20-23",
+      "code": "23",
+      "name": "นพค.23",
+      "level": 3,
+      "level_name": "หน่วยงานย่อย",
+      "parent_id": "L2-20",
+      "parent_code": "20",
+      "rtarf_code": null,
+      "source_row": 25
+    },
+    {
+      "id": "L3-20-24",
+      "code": "24",
+      "name": "นพค.24",
+      "level": 3,
+      "level_name": "หน่วยงานย่อย",
+      "parent_id": "L2-20",
+      "parent_code": "20",
+      "rtarf_code": null,
+      "source_row": 26
+    },
+    {
+      "id": "L3-20-25",
+      "code": "25",
+      "name": "นพค.25",
+      "level": 3,
+      "level_name": "หน่วยงานย่อย",
+      "parent_id": "L2-20",
+      "parent_code": "20",
+      "rtarf_code": null,
+      "source_row": 27
+    },
+    {
+      "id": "L3-20-26",
+      "code": "26",
+      "name": "นพค.26",
+      "level": 3,
+      "level_name": "หน่วยงานย่อย",
+      "parent_id": "L2-20",
+      "parent_code": "20",
+      "rtarf_code": null,
+      "source_row": 28
+    },
+    {
+      "id": "L3-20-28",
+      "code": "28",
+      "name": "วส.909",
+      "level": 3,
+      "level_name": "หน่วยงานย่อย",
+      "parent_id": "L2-20",
+      "parent_code": "20",
+      "rtarf_code": null,
+      "source_row": 29
+    },
+    {
+      "id": "L3-20-27",
+      "code": "27",
+      "name": "ช.พัฒนา สนภ.2",
+      "level": 3,
+      "level_name": "หน่วยงานย่อย",
+      "parent_id": "L2-20",
+      "parent_code": "20",
+      "rtarf_code": null,
+      "source_row": 30
+    },
+    {
+      "id": "L3-30-31",
+      "code": "31",
+      "name": "นพค.31",
+      "level": 3,
+      "level_name": "หน่วยงานย่อย",
+      "parent_id": "L2-30",
+      "parent_code": "30",
+      "rtarf_code": null,
+      "source_row": 32
+    },
+    {
+      "id": "L3-30-32",
+      "code": "32",
+      "name": "นพค.32",
+      "level": 3,
+      "level_name": "หน่วยงานย่อย",
+      "parent_id": "L2-30",
+      "parent_code": "30",
+      "rtarf_code": null,
+      "source_row": 33
+    },
+    {
+      "id": "L3-30-33",
+      "code": "33",
+      "name": "นพค.33",
+      "level": 3,
+      "level_name": "หน่วยงานย่อย",
+      "parent_id": "L2-30",
+      "parent_code": "30",
+      "rtarf_code": null,
+      "source_row": 34
+    },
+    {
+      "id": "L3-30-34",
+      "code": "34",
+      "name": "นพค.34",
+      "level": 3,
+      "level_name": "หน่วยงานย่อย",
+      "parent_id": "L2-30",
+      "parent_code": "30",
+      "rtarf_code": null,
+      "source_row": 35
+    },
+    {
+      "id": "L3-30-35",
+      "code": "35",
+      "name": "นพค.35",
+      "level": 3,
+      "level_name": "หน่วยงานย่อย",
+      "parent_id": "L2-30",
+      "parent_code": "30",
+      "rtarf_code": null,
+      "source_row": 36
+    },
+    {
+      "id": "L3-30-36",
+      "code": "36",
+      "name": "นพค.36",
+      "level": 3,
+      "level_name": "หน่วยงานย่อย",
+      "parent_id": "L2-30",
+      "parent_code": "30",
+      "rtarf_code": null,
+      "source_row": 37
+    },
+    {
+      "id": "L3-30-38",
+      "code": "38",
+      "name": "วส.914",
+      "level": 3,
+      "level_name": "หน่วยงานย่อย",
+      "parent_id": "L2-30",
+      "parent_code": "30",
+      "rtarf_code": null,
+      "source_row": 38
+    },
+    {
+      "id": "L3-30-37",
+      "code": "37",
+      "name": "ช.พัฒนา สนภ.3",
+      "level": 3,
+      "level_name": "หน่วยงานย่อย",
+      "parent_id": "L2-30",
+      "parent_code": "30",
+      "rtarf_code": null,
+      "source_row": 39
+    },
+    {
+      "id": "L3-40-41",
+      "code": "41",
+      "name": "นพค.41",
+      "level": 3,
+      "level_name": "หน่วยงานย่อย",
+      "parent_id": "L2-40",
+      "parent_code": "40",
+      "rtarf_code": null,
+      "source_row": 41
+    },
+    {
+      "id": "L3-40-42",
+      "code": "42",
+      "name": "นพค.42",
+      "level": 3,
+      "level_name": "หน่วยงานย่อย",
+      "parent_id": "L2-40",
+      "parent_code": "40",
+      "rtarf_code": null,
+      "source_row": 42
+    },
+    {
+      "id": "L3-40-43",
+      "code": "43",
+      "name": "นพค.43",
+      "level": 3,
+      "level_name": "หน่วยงานย่อย",
+      "parent_id": "L2-40",
+      "parent_code": "40",
+      "rtarf_code": null,
+      "source_row": 43
+    },
+    {
+      "id": "L3-40-44",
+      "code": "44",
+      "name": "นพค.44",
+      "level": 3,
+      "level_name": "หน่วยงานย่อย",
+      "parent_id": "L2-40",
+      "parent_code": "40",
+      "rtarf_code": null,
+      "source_row": 44
+    },
+    {
+      "id": "L3-40-45",
+      "code": "45",
+      "name": "นพค.45",
+      "level": 3,
+      "level_name": "หน่วยงานย่อย",
+      "parent_id": "L2-40",
+      "parent_code": "40",
+      "rtarf_code": null,
+      "source_row": 45
+    },
+    {
+      "id": "L3-40-46",
+      "code": "46",
+      "name": "นพค.46",
+      "level": 3,
+      "level_name": "หน่วยงานย่อย",
+      "parent_id": "L2-40",
+      "parent_code": "40",
+      "rtarf_code": null,
+      "source_row": 46
+    },
+    {
+      "id": "L3-40-48",
+      "code": "48",
+      "name": "วส.912",
+      "level": 3,
+      "level_name": "หน่วยงานย่อย",
+      "parent_id": "L2-40",
+      "parent_code": "40",
+      "rtarf_code": null,
+      "source_row": 47
+    },
+    {
+      "id": "L3-40-47",
+      "code": "47",
+      "name": "ช.พัฒนา สนภ.4",
+      "level": 3,
+      "level_name": "หน่วยงานย่อย",
+      "parent_id": "L2-40",
+      "parent_code": "40",
+      "rtarf_code": null,
+      "source_row": 48
+    },
+    {
+      "id": "L3-50-51",
+      "code": "51",
+      "name": "นพค.51",
+      "level": 3,
+      "level_name": "หน่วยงานย่อย",
+      "parent_id": "L2-50",
+      "parent_code": "50",
+      "rtarf_code": null,
+      "source_row": 50
+    },
+    {
+      "id": "L3-50-52",
+      "code": "52",
+      "name": "นพค.52",
+      "level": 3,
+      "level_name": "หน่วยงานย่อย",
+      "parent_id": "L2-50",
+      "parent_code": "50",
+      "rtarf_code": null,
+      "source_row": 51
+    },
+    {
+      "id": "L3-50-53",
+      "code": "53",
+      "name": "นพค.53",
+      "level": 3,
+      "level_name": "หน่วยงานย่อย",
+      "parent_id": "L2-50",
+      "parent_code": "50",
+      "rtarf_code": null,
+      "source_row": 52
+    },
+    {
+      "id": "L3-50-54",
+      "code": "54",
+      "name": "นพค.54",
+      "level": 3,
+      "level_name": "หน่วยงานย่อย",
+      "parent_id": "L2-50",
+      "parent_code": "50",
+      "rtarf_code": null,
+      "source_row": 53
+    },
+    {
+      "id": "L3-50-55",
+      "code": "55",
+      "name": "นพค.55",
+      "level": 3,
+      "level_name": "หน่วยงานย่อย",
+      "parent_id": "L2-50",
+      "parent_code": "50",
+      "rtarf_code": null,
+      "source_row": 54
+    },
+    {
+      "id": "L3-50-56",
+      "code": "56",
+      "name": "นพค.56",
+      "level": 3,
+      "level_name": "หน่วยงานย่อย",
+      "parent_id": "L2-50",
+      "parent_code": "50",
+      "rtarf_code": null,
+      "source_row": 55
+    },
+    {
+      "id": "L3-50-58",
+      "code": "58",
+      "name": "วส.921",
+      "level": 3,
+      "level_name": "หน่วยงานย่อย",
+      "parent_id": "L2-50",
+      "parent_code": "50",
+      "rtarf_code": null,
+      "source_row": 56
+    },
+    {
+      "id": "L3-50-57",
+      "code": "57",
+      "name": "ช.พัฒนา สนภ.5",
+      "level": 3,
+      "level_name": "หน่วยงานย่อย",
+      "parent_id": "L2-50",
+      "parent_code": "50",
+      "rtarf_code": null,
+      "source_row": 57
+    },
+    {
+      "id": "L3-60-67",
+      "code": "67",
+      "name": "กกส.สทพ.นทพ.",
+      "level": 3,
+      "level_name": "หน่วยงานย่อย",
+      "parent_id": "L2-60",
+      "parent_code": "60",
+      "rtarf_code": null,
+      "source_row": 59
+    },
+    {
+      "id": "L3-60-66",
+      "code": "66",
+      "name": "กสข.สทพ.นทพ.",
+      "level": 3,
+      "level_name": "หน่วยงานย่อย",
+      "parent_id": "L2-60",
+      "parent_code": "60",
+      "rtarf_code": null,
+      "source_row": 60
+    },
+    {
+      "id": "L3-60-61-R61",
+      "code": "61",
+      "name": "นกส.1 สทพ.นทพ.",
+      "level": 3,
+      "level_name": "หน่วยงานย่อย",
+      "parent_id": "L2-60",
+      "parent_code": "60",
+      "rtarf_code": null,
+      "source_row": 61
+    },
+    {
+      "id": "L3-60-62",
+      "code": "62",
+      "name": "นกส.2 สทพ.นทพ.",
+      "level": 3,
+      "level_name": "หน่วยงานย่อย",
+      "parent_id": "L2-60",
+      "parent_code": "60",
+      "rtarf_code": null,
+      "source_row": 62
+    },
+    {
+      "id": "L3-60-63",
+      "code": "63",
+      "name": "นกส.3 สทพ.นทพ.",
+      "level": 3,
+      "level_name": "หน่วยงานย่อย",
+      "parent_id": "L2-60",
+      "parent_code": "60",
+      "rtarf_code": null,
+      "source_row": 63
+    },
+    {
+      "id": "L3-60-61-R64",
+      "code": "61",
+      "name": "นกส.4 สทพ.นทพ.",
+      "level": 3,
+      "level_name": "หน่วยงานย่อย",
+      "parent_id": "L2-60",
+      "parent_code": "60",
+      "rtarf_code": null,
+      "source_row": 64
+    },
+    {
+      "id": "L3-60-65",
+      "code": "65",
+      "name": "นกส.5 สทพ.นทพ.",
+      "level": 3,
+      "level_name": "หน่วยงานย่อย",
+      "parent_id": "L2-60",
+      "parent_code": "60",
+      "rtarf_code": null,
+      "source_row": 65
+    }
+  ]
+}

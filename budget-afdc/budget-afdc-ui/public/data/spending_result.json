@@ -1,0 +1,59 @@
+{
+  "year": "2569",
+  "title": "ผลการเบิกจ่ายงบประมาณรายจ่ายประจำปีงบประมาณ พ.ศ. 2569 ของ บก.ทท.",
+  "subtitle": "ณ 1 ธ.ค. 68 หน่วย: ล้านบาท",
+
+  "pie": {
+    "totalBudget": 15170.99,
+    "items": [
+      {
+        "type": "เบิกจ่าย",
+        "amount": 1879.10,
+        "percent": 12.39
+      },
+      {
+        "type": "คงเหลือ",
+        "amount": 13291.89,
+        "percent": 87.61
+      }
+    ]
+  },
+
+  "budgetExecution": [
+    {
+      "category": "ภาพรวม",
+      "budget": 15170.99,
+      "actual": 1879.10,
+      "percent": 12.39,
+      "remaining": 13291.89,
+      "targetDaily": 22.24,
+      "diffFromTarget": -9.85
+    },
+    {
+      "category": "รายจ่ายประจำ",
+      "budget": 10606.45,
+      "actual": 1637.31,
+      "percent": 15.44,
+      "remaining": 8969.14,
+      "targetDaily": 24.93,
+      "diffFromTarget": -9.49
+    },
+    {
+      "category": "รายจ่ายลงทุน",
+      "budget": 4564.54,
+      "actual": 241.79,
+      "percent": 5.30,
+      "remaining": 4322.75,
+      "targetDaily": 13.48,
+      "diffFromTarget": -8.18
+    }
+  ],
+
+  "gauges": {
+    "overall": 12.39,
+    "regular": 15.44,
+    "investment": 5.30
+  },
+
+  "timeline": []
+}

@@ -1,0 +1,18 @@
+{
+  "organizations": [
+    	{ "org_id": 14, "parent_id": null, "org_name": "สำนักงานปลัดบัญชีทหาร" },
+    	{ "org_id": 141, "parent_id": 14, "org_name": "สบท.ฯ" },
+    	{ "org_id": 1411, "parent_id": 141, "org_name": "กบท.สบท.ฯ" },
+	    { "org_id": 1412, "parent_id": 141, "org_name": "กคก.สบท.ฯ" },
+	    { "org_id": 1413, "parent_id": 141, "org_name": "กพร.สบท.ฯ" },
+	    { "org_id": 142, "parent_id": 14, "org_name": "กงป.ฯ" },
+      { "org_id": 143, "parent_id": 14, "org_name": "กคป.ฯ" },
+      { "org_id": 144, "parent_id": 14, "org_name": "กตป.ฯ" },
+      { "org_id": 145, "parent_id": 14, "org_name": "กจก.ฯ" },
+      { "org_id": 146, "parent_id": 14, "org_name": "กกล.ฯ" },
+      { "org_id": 147, "parent_id": 14, "org_name": "กทด.ฯ" },
+      { "org_id": 148, "parent_id": 14, "org_name": "ผกง.ฯ" },
+      { "org_id": 148, "parent_id": 14, "org_name": "งป.ฯ" },
+      { "org_id": 148, "parent_id": 14, "org_name": "นตส.ฯ" } 
+  ]
+}

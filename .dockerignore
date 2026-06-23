@@ -1,0 +1,11 @@
+budget-ui/node_modules
+budget-ui/dist
+budget-ui/.git
+budget-ui/npm-debug.log*
+budget-api/node_modules
+budget-ai/node_modules
+budget-ai/data/ocr-cache
+budget-ai/data/generated-images
+budget-ai/data/generated-audio
+budget-afdc/**/node_modules
+.git

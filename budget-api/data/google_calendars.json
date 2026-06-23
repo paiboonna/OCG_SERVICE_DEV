@@ -1,0 +1,17 @@
+{
+  "enabled": true,
+  "calendars": [
+    {
+      "id": "primary",
+      "name": "Google Calendar ส่วนตัว",
+      "color": "#f3f4f6",
+      "enabled": true
+    },
+    {
+      "id": "th.th#holiday@group.v.calendar.google.com",
+      "name": "วันสำคัญและวันหยุดไทย",
+      "color": "#f4a3a8",
+      "enabled": true
+    }
+  ]
+}

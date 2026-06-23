@@ -1,0 +1,26 @@
+[
+  {
+    "username": "admin",
+    "password": "1234",
+    "role": "admin",
+    "fullName": "ผู้ดูแลระบบ"
+  },
+    {
+    "username": "comm",
+    "password": "1234",
+    "role": "comm",
+    "fullName": "ผู้บริหาร"
+  },
+  {
+    "username": "plan1",
+    "password": "1234",
+    "role": "plan",
+    "fullName": "เจ้าหน้าที่แผน"
+  },
+  {
+    "username": "budget1",
+    "password": "1234",
+    "role": "budget",
+    "fullName": "เจ้าหน้าที่งบประมาณ"
+  }
+]

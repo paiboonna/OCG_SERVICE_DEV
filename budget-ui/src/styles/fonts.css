@@ -1,0 +1,97 @@
+@font-face{
+  font-family:'Sarabun';
+  src:url('/fonts/Sarabun-Regular.ttf') format('truetype');
+  font-weight:400;
+}
+
+h1, h2, h3, .page-title {
+  font-size: 20px;   /* เดิมอาจจะ 24 หรือ 28 */
+}
+
+.ant-table {
+  font-size: 13px;
+}
+.ant-table th {
+  font-size: 13px;
+  font-weight: 600;
+}
+.ant-table td {
+  font-size: 13px;
+}
+
+html, body {
+  font-size: 14px;
+}
+
+.ant-table {
+  font-size: 13px;
+}
+
+.ant-form-item-label > label {
+  font-size: 13px;
+}
+
+.ant-menu-item {
+  font-size: 14px;
+}
+
+.ant-select-selector {
+  font-size: 13px !important;
+}
+
+.ant-input {
+  font-size: 13px;
+}
+
+.col-small {
+  font-size: 13px;
+}
+
+.small-text {
+  font-size: 14px;
+}
+
+.small-text .ant-input,
+.small-text .ant-select-selector {
+  font-size: 14px !important;
+}
+
+/* ลดฟอนต์ของพื้นที่แสดงผล (1–10 จาก … รายการ) + ตัวเลขหน้า */
+.ant-pagination {
+  font-size: 12px;
+}
+
+/* ลดเฉพาะปุ่มตัวเลขให้เล็กลงด้วย */
+.ant-pagination-item {
+  font-size: 12px;
+  min-width: 26px;    /* ให้ปุ่มไม่ใหญ่ */
+  height: 26px;
+  line-height: 26px;
+}
+
+/* ปุ่มที่ active (เลขที่เลือกอยู่) */
+.ant-pagination-item-active {
+  border-radius: 4px;
+  font-size: 13px;
+  min-width: 26px;
+  height: 26px;
+  line-height: 26px;
+}
+
+
+
+.summary-row {
+  background: #f5f5f5 !important;
+  font-weight: bold;
+}
+
+.ant-table-wrapper {
+  overflow-x: visible !important;
+}
+.ant-table {
+  overflow-x: visible !important;
+}
+
+.ant-table-container {
+  overflow-x: visible !important;
+}
